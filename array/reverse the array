@@ -1,0 +1,6 @@
+import array as arr 
+a=arr.array('i',[2,3,4,55])
+a.reverse()# reverse the array using the build in reverse function
+print(a)
+b=a[::-1] #reverse the array using slicing 
+print(b)

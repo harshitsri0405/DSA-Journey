@@ -1,0 +1,6 @@
+import array as arr
+a=arr.array('i',[1,2,3,34,4,5])
+a.insert(3,56)#insert the value with the help of index no.
+a.append(100)#append are used to insert at the last
+a[2]=266#direct insert using index no 
+print(a)

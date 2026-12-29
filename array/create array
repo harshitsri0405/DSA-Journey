@@ -1,0 +1,13 @@
+import array as arr
+a=arr.array('i',[1,2,3,4])
+for x in a:
+    print(x, end =" ")
+    
+
+#create array using numpy 
+
+import numpy as np
+
+b = np.array(['hello', 'world', 'python'], dtype='U')
+
+print(b)
