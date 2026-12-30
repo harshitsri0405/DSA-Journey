@@ -1,0 +1,11 @@
+from numpy import*
+a= linspace(10,20,11)#It generates a specified number of equally spaced values between a starting and ending point.
+b=arange(1,10,2)#It generates values within a given range using a specified step size.
+print(b)
+print(a)
+c=zeros(9)#Creates an array filled with 0
+print(c)
+d=ones(8)#Creates an array filled with 1.
+print(d)
+e=full(7,3)#Creates an array filled with a specific value that you choose.
+print(e)
