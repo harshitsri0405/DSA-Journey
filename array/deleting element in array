@@ -1,0 +1,6 @@
+import array as arr
+a=arr.array('i',[3,3,45,5,6,7,78,7,9])
+a.pop(4)#delete using the index no.
+a.remove(78)#delete by using the element 
+a.clear()#delete whole array
+print(a)
